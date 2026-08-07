@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rihla Travel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/login.html">
+
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-white py-3 shadow-sm">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-3" href="#">
+
+                <div class="logo-icon">
+                    <img src="/images/Icon.png" alt="Rihla Travel Logo" class="img-fluid-2">
+                </div>
+
+                <div class="logo-text">
+                    <h2>
+                        <span class="rih">Rih</span><span class="la">la</span>
+                    </h2>
+
+                    <span class="sub-title-e">EGYPT TRAVEL</span>
+                </div>
+
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/trip.html">Trips</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/My-Bookings.html">My Bookings</a>
+                    </li>
+                </ul>
+
+                <div class="d-flex gap-3">
+
+                    <a href="/login.html" class="btn signin-btn">
+                        <i class="fa-regular fa-circle-user" style="color: rgb(0, 0, 0);"></i>
+
+                        Signin
+                    </a>
+
+                    <a href="/trip.html" class="btn book-btn">
+                        <i class="fa-solid fa-location-dot" style="color: rgb(240, 237, 236);"></i>
+
+                        Book Now
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    </nav>
+
+
+    <section class="hero">
+
+        <div class="overlay"></div>
+
+        <div class="container">
+
+            <div class="row align-items-center hero-content">
+
+
+                <div class="col-lg-7">
+
+                    <span class="badge-travel">
+                        Egypt's #1 Travel Platform
+                    </span>
+
+                    <h1>
+                        Discover Egypt's Best
+                        <span>Travel Experiences</span>
+                    </h1>
+
+                    <p>
+                        Journey through ancient wonders and modern marvels.
+                        Premium bus travel connecting Egypt's most iconic
+                        destinations with unparalleled comfort.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#" class="btn explore-btn">
+                            <i class="bi bi-search"></i>
+                            Explore Trips
+                        </a>
+
+                        <a href="/My-Bookings.html" class="btn booking-btn">
+                            <i class="bi bi-geo-alt"></i>
+                            My Booking
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-5">
+
+                    <div class="stats-card">
+
+                        <div class="stat">
+                            <h4>48+</h4>
+                            <small>Active Routes</small>
+                        </div>
+
+                        <div class="stat">
+                            <h4>120+</h4>
+                            <small>Daily Trips</small>
+                        </div>
+
+                        <div class="stat">
+                            <h4>4.8★</h4>
+                            <small>Avg Rating</small>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="search-section">
+
+        <div class="container">
+
+            <div class="search-box">
+
+                <div class="row g-3 align-items-center">
+
+                    <div class="col-lg-3">
+                        <input type="text" class="form-control" placeholder="Where to?">
+                    </div>
+
+                    <div class="col-lg-3">
+                        <input type="text" class="form-control" placeholder="DD/MM/YY">
+                    </div>
+
+                    <div class="col-lg-3">
+                        <select class="form-select">
+                            <option>1 Traveler</option>
+                            <option>2 Travelers</option>
+                            <option>3 Travelers</option>
+                        </select>
+                    </div>
+
+                    <div class="col-lg-3">
+                        <button class="btn search-btn w-100">
+                            <i class="bi bi-search"></i>
+                            Search Trips
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <section class="popular-routes py-5">
+
+        <div class="container">
+
+            <div class="section-title text-center mb-5">
+
+                <span class="section-badge">
+                    <i class="fa-solid fa-star"></i>
+                    Featured Trips
+                </span>
+
+                <h2>
+                    Popular Routes Across Egypt
+                </h2>
+
+                <p>
+                    Hand-picked journeys to Egypt's most iconic destinations
+                    with premium comfort and unbeatable prices.
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Card 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="trip-card">
+
+                        <img src="https://images.unsplash.com/photo-1568322445389-f64ac2515020?w=800" class="img-fluid">
+
+                        <div class="trip-content">
+
+                            <div class="trip-head">
+
+                                <h5>Cairo → Luxor</h5>
+
+                                <div>
+                                    <h4><i class="fa-solid fa-dollar-sign" style="color: rgb(234, 99, 22);"></i>
+                                        45</h4>
+                                    <small>per seat</small>
+                                </div>
+
+                            </div>
+
+                            <p><i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i> 08:00 AM · VIP Sleeper
+                            </p>
+
+                            <div class="trip-info">
+
+                                <span class="rating">
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <small>4.8 (234)</small>
+                                </span>
+
+                                <span class="seats">
+                                    18 seats left
+                                </span>
+
+                            </div>
+
+                            <div class="trip-buttons">
+
+                                <a href="/trip.html" class="btn details-btn">
+                                    View Details
+                                    <i class="fa-solid fa-location-dot" style="color: rgb(0, 0, 0);"></i>
+                                </a>
+
+                                <a href="/Trip-Details.html" class="btn book-btn-card">
+
+                                    Book Now
+                                    <i class="fa-solid fa-location-dot" style="color: rgb(240, 237, 236);"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="trip-card">
+
+                        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800" class="img-fluid">
+
+                        <div class="trip-content">
+
+                            <div class="trip-head">
+                                <h5>Cairo → Aswan</h5>
+
+                                <div>
+                                    <h4><i class="fa-solid fa-dollar-sign" style="color: rgb(234, 99, 22);"></i>
+                                        45</h4>
+                                    <small>per seat</small>
+                                </div>
+                            </div>
+
+                            <p><i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i> 07:00 AM · VIP Sleeper
+                            </p>
+
+                            <div class="trip-info">
+
+                                <span class="rating">
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <small>4.8 (234)</small>
+                                </span>
+
+                                <span class="seats">
+                                    18 seats left
+                                </span>
+
+                            </div>
+
+                            <div class="trip-buttons">
+
+                                <a href="/trip.html" class="btn details-btn">
+                                    View Details
+                                    <i class="fa-solid fa-location-dot" style="color: rgb(0, 0, 0);"></i>
+                                </a>
+
+                                <a href="/Trip-Details.html" class="btn book-btn-card">
+
+                                    Book Now
+                                    <i class="fa-solid fa-location-dot" style="color: rgb(240, 237, 236);"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="trip-card">
+
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800" class="img-fluid">
+
+                        <div class="trip-content">
+
+                            <div class="trip-head">
+                                <h5>Cairo → Hurghada</h5>
+
+                                <div>
+                                    <h4><i class="fa-solid fa-dollar-sign" style="color: rgb(234, 99, 22);"></i>
+                                        45</h4>
+                                    <small>per seat</small>
+                                </div>
+                            </div>
+
+                            <p><i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i> 07:00 AM · VIP Sleeper
+                            </p>
+
+                            <div class="trip-info">
+
+                                <span class="rating">
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <small>4.8 (234)</small>
+                                </span>
+
+                                <span class="seats">
+                                    18 seats left
+                                </span>
+
+                            </div>
+
+                            <div class="trip-buttons">
+
+                                <a href="/trip.html" class="btn details-btn">
+                                    View Details
+                                    <i class="fa-solid fa-location-dot" style="color: rgb(0, 0, 0);"></i>
+                                </a>
+
+                                <a href="/Trip-Details.html" class="btn book-btn-card">
+
+                                    Book Now
+                                    <i class="fa-solid fa-location-dot" style="color: rgb(240, 237, 236);"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="trip-card">
+
+                        <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=800" class="img-fluid">
+
+                        <div class="trip-content">
+
+                            <div class="trip-head">
+                                <h5>Cairo → Luxor</h5>
+
+                                <div>
+                                    <h4><i class="fa-solid fa-dollar-sign" style="color: rgb(234, 99, 22);"></i>
+                                        45</h4>
+                                    <small>per seat</small>
+                                </div>
+                            </div>
+
+                            <p><i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i> 08:00 AM · VIP Sleeper
+                            </p>
+
+                            <div class="trip-info">
+
+                                <span class="rating">
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <small>4.8 (234)</small>
+                                </span>
+
+                                <span class="seats">
+                                    18 seats left
+                                </span>
+
+                            </div>
+
+                            <div class="trip-buttons">
+
+                                <a href="/trip.html" class="btn details-btn">
+                                    View Details
+                                    <i class="fa-solid fa-location-dot" style="color: rgb(0, 0, 0);"></i>
+                                </a>
+
+                                <a href="/Trip-Details.html" class="btn book-btn-card">
+
+                                    Book Now
+                                    <i class="fa-solid fa-location-dot" style="color: rgb(240, 237, 236);"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="trip-card">
+
+                        <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?w=800" class="img-fluid">
+
+                        <div class="trip-content">
+
+                            <div class="trip-head">
+                                <h5>Cairo → Siwa</h5>
+
+                                <div>
+                                    <h4><i class="fa-solid fa-dollar-sign" style="color: rgb(234, 99, 22);"></i>
+                                        45</h4>
+                                    <small>per seat</small>
+                                </div>
+                            </div>
+
+                            <p><i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i> 07:00 AM · VIP Sleeper
+                            </p>
+
+                            <div class="trip-info">
+
+                                <span class="rating">
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <small>4.8 (234)</small>
+                                </span>
+
+                                <span class="seats">
+                                    18 seats left
+                                </span>
+
+                            </div>
+
+                            <div class="trip-buttons">
+
+                                <a href="/trip.html" class="btn details-btn">
+                                    View Details
+                                    <i class="fa-solid fa-location-dot" style="color: rgb(0, 0, 0);"></i>
+                                </a>
+
+                                <a href="/Trip-Details.html" class="btn book-btn-card">
+
+                                    Book Now
+                                    <i class="fa-solid fa-location-dot" style="color: rgb(240, 237, 236);"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="trip-card">
+
+                        <img src="https://images.unsplash.com/photo-1577717903315-1691ae25ab3f?w=800" class="img-fluid">
+
+                        <div class="trip-content">
+
+                            <div class="trip-head">
+                                <h5>Luxor → Aswan</h5>
+
+                                <div>
+                                    <h4><i class="fa-solid fa-dollar-sign" style="color: rgb(234, 99, 22);"></i>
+                                        45</h4>
+                                    <small>per seat</small>
+                                </div>
+                            </div>
+
+                            <p><i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i> 07:00 AM · VIP Sleeper
+                            </p>
+
+                            <div class="trip-info">
+
+                                <span class="rating">
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                    <small>4.8 (234)</small>
+                                </span>
+
+                                <span class="seats">
+                                    18 seats left
+                                </span>
+
+                            </div>
+
+                            <div class="trip-buttons">
+
+                                <a href="/trip.html" class="btn details-btn">
+                                    View Details
+                                    <i class="fa-solid fa-location-dot" style="color: rgb(0, 0, 0);"></i>
+                                </a>
+
+                                <a href="/Trip-Details.html" class="btn book-btn-card">
+                                    Book Now
+                                    <i class="fa-solid fa-location-dot" style="color: rgb(240, 237, 236);"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="/trip.html" class="btn all-trips-btn">
+
+                    View All Trips
+                    <i class="fa-solid fa-location-dot" style="color: rgb(0, 0, 0);"></i>
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="Hero">
+        <div class="container text-center">
+
+            <span class="hero-badge"> <i class="fa-solid fa-star" style="color: rgb(234, 99, 22);"></i>
+                Discover Egypt</span>
+
+            <h1 class="Hero-title">
+                Travel Smarter With EgyTrips
+            </h1>
+
+            <p class="Hero-text">
+                Discover Egypt's beauty with curated destinations and unforgettable experiences.
+            </p>
+
+            <div class="row g-4 mt-4">
+
+                <div class="col-md-3">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-bus" style="color: rgb(0, 0, 0);"></i>
+                        </div>
+                        <h6>Comfortable Buses</h6>
+                        <p>VIP sleeper seats, climate control, and spacious legroom for every journey.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-location-arrow"
+                                style="color: rgb(0, 0, 0);"></i>
+
+                        </div>
+
+                        <h6>Easy Booking</h6>
+                        <p>Book your seat in under 2 minutes with our streamlined booking process.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-user-shield" style="color: rgb(0, 0, 0);"></i>
+                        </div>
+                        <h6>Secure Payments</h6>
+                        <p>Bank-grade security protects every transaction. Your data is always safe.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-location-dot" style="color: rgb(0, 0, 0);"></i>
+                        </div>
+                        <h6>Best Destinations</h6>
+                        <p>Explore top destinations in Egypt.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="featured py-5">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <span class="sub-title"><i class="fa-solid fa-plane-departure" style="color: rgb(0, 0, 0);"></i>
+                    Top Destinations</span>
+
+                <h2 class="section-title">
+                    Featured <span>Destinations</span>
+                </h2>
+
+                <p class="section-desc">
+                    Explore Egypt's most iconic destinations and
+                    unforgettable experiences.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="destination-card">
+
+                        <img src="/images/Giza & Cairo.png" alt="">
+
+                        <span class="tag">Heritage</span>
+
+                        <div class="card-content">
+
+                            <div class="rating">
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i> <span>(1240)</span>
+                            </div>
+
+                            <h4>Giza & Cairo</h4>
+
+                            <p>
+                                Pyramids, Sphinx & Vibrant City Life
+                            </p>
+
+                            <small>
+                                12 trips available →
+                            </small>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="destination-card">
+
+                        <img src="images/Alexandria.png" alt="">
+
+                        <span class="tag">Heritage</span>
+
+                        <div class="card-content">
+
+                            <div class="rating">
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i> <span>(1240)</span>
+                            </div>
+
+                            <h4>Giza & Cairo</h4>
+
+                            <p>
+                                Pyramids, Sphinx & Vibrant City Life
+                            </p>
+
+                            <small>
+                                12 trips available →
+                            </small>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="destination-card">
+
+                        <img src="images/Sharm El Sheikh.png" alt="">
+
+                        <span class="tag">Heritage</span>
+
+                        <div class="card-content">
+
+                            <div class="rating">
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i> <span>(1240)</span>
+                            </div>
+
+                            <h4>Giza & Cairo</h4>
+
+                            <p>
+                                Pyramids, Sphinx & Vibrant City Life
+                            </p>
+
+                            <small>
+                                12 trips available →
+                            </small>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="destination-card">
+
+                        <img src="images/Luxor.png" alt="">
+
+                        <span class="tag">Heritage</span>
+
+                        <div class="card-content">
+
+                            <div class="rating">
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i> <span>(1240)</span>
+                            </div>
+
+                            <h4>Giza & Cairo</h4>
+
+                            <p>
+                                Pyramids, Sphinx & Vibrant City Life
+                            </p>
+
+                            <small>
+                                12 trips available →
+                            </small>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="destination-card">
+
+                        <img src="images/Cairo to Aswan.png" alt="">
+
+                        <span class="tag">Heritage</span>
+
+                        <div class="card-content">
+
+                            <div class="rating">
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i> <span>(1240)</span>
+                            </div>
+
+                            <h4>Giza & Cairo</h4>
+
+                            <p>
+                                Pyramids, Sphinx & Vibrant City Life
+                            </p>
+
+                            <small>
+                                12 trips available →
+                            </small>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="destination-card">
+
+                        <img src="images/Hurghada.png" alt="">
+
+                        <span class="tag">Heritage</span>
+
+                        <div class="card-content">
+
+                            <div class="rating">
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i> <span>(1240)</span>
+                            </div>
+
+                            <h4>Giza & Cairo</h4>
+
+                            <p>
+                                Pyramids, Sphinx & Vibrant City Life
+                            </p>
+
+                            <small>
+                                12 trips available →
+                            </small>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <section class="cta-wrapper pb-5">
+        <div class="container">
+
+            <div class="cta-section">
+                <div class="row align-items-center">
+
+                    <div class="egypt-gallery">
+
+                        <img src="images/Giza & Cairo.png" class="main-img" alt="Pyramids">
+
+                        <div class="polaroid polaroid-left">
+                            <img src="images/Luxor to Aswan.png" alt="">
+                        </div>
+
+                        <div class="polaroid polaroid-right">
+                            <img src="images/Luxor.png" alt="">
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-7 text-center">
+                        <h2>Ready for Your Egyptian Adventure?</h2>
+
+                        <p>
+                            Join thousands of travelers discovering Egypt's wonders.
+                        </p>
+
+                        <button class="btn-book">
+                            Book Trip
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+        <section class="testimonials py-5">
+        </section>
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <span class="section-badge">
+                    Traveler Stories
+                </span>
+
+                <h2 class="testimonial-title">
+                    What Our Travelers <span>Say</span>
+                </h2>
+
+                <p class="testimonial-desc">
+                    Real stories from people who explored Egypt with us.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="quote">❝</div>
+
+                        <p class="testimonial-text">
+                            "EgyTrips made our Cairo to Luxor journey absolutely magical. The VIP sleeper bus was
+                            immaculate, the seats were incredibly comfortable, and the on-board service was top
+                            notch. Will definitely book again!"
+                        </p>
+
+                        <div class="user">
+                            <img src="/images/Sarah Johnson.png" alt="">
+                            <div>
+                                <h6>Sarah Johnson</h6>
+                                <small>Travel Blogger</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="quote">❝</div>
+
+                        <p class="testimonial-text">
+                            "EgyTrips made our Cairo to Luxor journey absolutely magical. The VIP sleeper bus was
+                            immaculate, the seats were incredibly comfortable, and the on-board service was top
+                            notch. Will definitely book again!"
+                        </p>
+
+                        <div class="user">
+                            <img src="/images/Sarah Johnson.png" alt="">
+                            <div>
+                                <h6>Ahmed Ali</h6>
+                                <small>Photographer</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="quote">❝</div>
+
+                        <p class="testimonial-text">
+                            "EgyTrips made our Cairo to Luxor journey absolutely magical. The VIP sleeper bus was
+                            immaculate, the seats were incredibly comfortable, and the on-board service was top
+                            notch. Will definitely book again!"
+                        </p>
+
+                        <div class="user">
+                            <img src="/images/Sarah Johnson.png" alt="">
+                            <div>
+                                <h6>Mona Hassan</h6>
+                                <small>Traveler</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="quote">❝</div>
+
+                        <p class="testimonial-text">
+                            "EgyTrips made our Cairo to Luxor journey absolutely magical. The VIP sleeper bus was
+                            immaculate, the seats were incredibly comfortable, and the on-board service was top
+                            notch. Will definitely book again!"
+                        </p>
+
+                        <div class="user">
+                            <img src="images/Sarah Johnson.png" alt="">
+                            <div>
+                                <h6>Omar Khaled</h6>
+                                <small>Engineer</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+
+            <div class="row g-5">
+
+
+
+
+
+
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="footer-logo">
+                        <div class="logo-container">
+
+                            <div class="logo-icon">
+                                <img src="/images/Icon.png" alt="Rihla Travel Logo" class="img-fluid-2">
+
+                            </div>
+                            <div class="logo-text">
+
+                                <h2>
+                                    <span class="rih-t">Rih</span><span class="la">la</span>
+                                </h2>
+
+                                <span class="sub-title-v">
+                                    EGYPT TRAVEL
+                                </span>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <p class="footer-desc">
+                        Egypt's premier travel platform,
+                        connecting you to the most
+                        beautiful destinations across the
+                        land of the pharaohs.
+                    </p>
+
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-2 col-md-6">
+
+                    <h5>Quick Links</h5>
+
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">All Trips</a></li>
+                        <li><a href="#">My Bookings</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+
+                    <h5>Top Destinations</h5>
+
+                    <ul class="footer-links">
+                        <li><a href="#">Luxor</a></li>
+                        <li><a href="#">Aswan</a></li>
+                        <li><a href="#">Hurghada</a></li>
+                        <li><a href="#">Siwa Oasis</a></li>
+                        <li><a href="#">Alexandria</a></li>
+                        <li><a href="#">Sharm El-Sheikh</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- Contact -->
+                <div class="col-lg-4 col-md-6">
+
+                    <h5>Contact Us</h5>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+
+                        <span>
+                            15 Tahrir Square, Cairo,<br>
+                            Egypt
+                        </span>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+
+                        <span>tito12345678tarek@gmail.com</span>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+
+                        <span>+20 101 115 9710</span>
+                    </div>
+
+                    <h6 class="subscribe-title">
+                        Subscribe for travel deals
+                    </h6>
+
+                    <div class="subscribe-box">
+                        <input type="email" placeholder="Your email">
+                        <button>Join</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>© 2025 EgyTrips. All rights reserved.</p>
+
+                <div class="footer-policy">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+
+            </div>
+
+        </div>
+    </footer>
+
+
+</body>
+
+</html>

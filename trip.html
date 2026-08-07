@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Hero</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/trip.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-white py-3 shadow-sm">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-3" href="#">
+
+                <div class="logo-icon">
+                    <img src="/images/Icon.png" alt="Rihla Travel Logo" class="img-fluid-2">
+                </div>
+
+                <div class="logo-text">
+                    <h2>
+                        <span class="rih-">Rih</span><span class="la-l">la</span>
+                    </h2>
+
+                    <span class="sub-title-e">EGYPT TRAVEL</span>
+                </div>
+
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/trip.html">
+                            Trips
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/My-Bookings.html">
+                            My Bookings
+                        </a>
+                    </li>
+
+                </ul>
+
+                <div class="d-flex gap-3">
+
+                    <a href="/login.html" class="btn signin-btn">
+                        <i class="fa-regular fa-circle-user" style="color: rgb(0, 0, 0);"></i>
+
+                        Sign in
+                    </a>
+
+                    <a href="/My-Bookings.html" class="btn book-btn">
+                        <i class="fa-solid fa-location-dot" style="color: rgb(240, 237, 236);"></i>
+
+                        Book Now
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <section class="hero">
+
+        <div class="overlay"></div>
+
+
+        <div class="container text-center hero-content">
+
+            <span class="badge bg-warning text-dark mb-3">
+                ★ Featured Trips
+            </span>
+
+            <h1 class="text-white fw-bold">
+                Popular Routes Across Egypt
+            </h1>
+
+            <p class="text-light">
+                Hand-picked journeys to Egypt’s most iconic destinations
+            </p>
+
+            <!-- SEARCH BOX -->
+            <div class="search-box mt-4">
+
+                <div class="row g-2 align-items-center">
+
+                    <div class="col-md">
+                        <div class="input-group">
+                            <span class="input-group-text"><i class="bi bi-geo-alt"></i></span>
+                            <input type="text" class="form-control" placeholder="Where to?">
+                        </div>
+                    </div>
+
+                    <div class="col-md">
+                        <div class="input-group">
+                            <span class="input-group-text"><i class="bi bi-calendar"></i></span>
+                            <input type="text" class="form-control" placeholder="DD/MM/YY">
+                        </div>
+                    </div>
+
+                    <div class="col-md">
+                        <div class="input-group">
+                            <span class="input-group-text"><i class="bi bi-people"></i></span>
+                            <select class="form-select">
+                                <option>1 Traveler</option>
+                                <option>2 Travelers</option>
+                                <option>3+ Travelers</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="col-md-auto">
+                        <button class="btn search-btn">
+                            <i class="bi bi-search"></i> Search Trips
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <div class="container-fluid py-5 main-bg">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+
+
+                <div class="col-lg-3">
+
+                    <div class="filter-box">
+
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <h6 class="mb-0 fw-bold">Filters</h6>
+                            <small class="clear">Clear all</small>
+                        </div>
+
+                        <label>Destination</label>
+
+                        <select class="form-select custom-select">
+                            <option>All Destination</option>
+                        </select>
+
+                        <label class="mt-4">Price Range</label>
+
+                        <input type="range" class="form-range">
+
+                        <div class="d-flex justify-content-between">
+                            <small>$0</small>
+                            <small>$200</small>
+                        </div>
+
+                        <label class="mt-4">Duration</label>
+
+                        <button class="duration-btn active-btn">Any duration</button>
+                        <button class="duration-btn">Under 4 hours</button>
+                        <button class="duration-btn">4 – 8 hours</button>
+                        <button class="duration-btn">Over 8 hours</button>
+
+                        <label class="mt-4">Trip Types</label>
+
+                        <div class="trip-types">
+
+                            <button class="type-btn active-type">
+                                Popular
+                            </button>
+
+                            <button class="type-btn">
+                                Express
+                            </button>
+
+                            <button class="type-btn">
+                                Express
+                            </button>
+
+                            <button class="type-btn">
+                                Express
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-9">
+
+                    <div class="top-bar">
+
+                        <span>8 trips found</span>
+
+                        <div class="sort-box">
+
+                            <span>Sort by:</span>
+
+                            <button class="sort-btn active-sort">
+                                Rating
+                            </button>
+
+                            <button class="sort-btn">
+                                Price
+                            </button>
+
+                            <button class="sort-btn">
+                                Duration
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="trip-card">
+
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600"
+                            class="trip-image">
+
+                        <div class="trip-content">
+
+                            <h3>Cairo → Hurghada</h3>
+
+                            <div class="trip-info">
+                                <i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i>
+                                09:00 AM – <i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i>
+                                02:00 PM • 5h
+                            </div>
+
+                            <div class="rating">
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                4.9 (32 reviews)
+                            </div>
+
+                            <div class="tags">
+                                <span>Premium Express</span>
+                                <span>24 seats left</span>
+                            </div>
+
+                            <div class="features">
+                                <span><i class="fa-solid fa-wifi" style="color: rgb(0, 0, 0);"></i>
+                                    WiFi</span>
+                                <span><i class="fa-regular fa-snowflake" style="color: rgb(0, 0, 0);"></i>
+                                    AC</span>
+                                <span> <i class="fa-solid fa-bolt" style="color: rgb(0, 0, 0);"></i>
+                                    USB Charging</span>
+                            </div>
+
+                        </div>
+
+                        <div class="trip-price">
+
+                            <small>From</small>
+
+                            <h2>$35</h2>
+
+                            <small>per seat</small>
+
+                            <button class="details-btn">
+                                View Details
+                            </button>
+
+                            <button class="book-btn-t" onclick="window.location.href='Trip-Details.html'">
+                                Book Now →
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="trip-card">
+
+                        <img src="/images/Cairo to Alexandria.png" class="trip-image">
+
+                        <div class="trip-content">
+
+                            <h3>Cairo → Hurghada</h3>
+
+                            <div class="trip-info">
+                                <i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i>
+                                09:00 AM – <i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i>02:00 PM
+                                • 5h
+                            </div>
+
+                            <div class="rating">
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                4.9 (32 reviews)
+                            </div>
+
+                            <div class="tags">
+                                <span>Premium Express</span>
+                                <span>24 seats left</span>
+                            </div>
+
+                            <div class="features">
+                                <span> <i class="fa-solid fa-wifi" style="color: rgb(0, 0, 0);"></i>
+                                    WiFi</span>
+                                <span><i class="fa-regular fa-snowflake" style="color: rgb(0, 0, 0);"></i>
+                                    AC</span>
+                                <span> <i class="fa-solid fa-bolt" style="color: rgb(0, 0, 0);"></i>
+
+                                    USB Charging</span>
+                            </div>
+
+                        </div>
+
+                        <div class="trip-price">
+
+                            <small>From</small>
+
+                            <h2>$35</h2>
+
+                            <small>per seat</small>
+
+                            <button class="details-btn">
+                                View Details
+                            </button>
+
+                            <button class="book-btn-t" onclick="window.location.href='Trip-Details.html'">
+                                Book Now →
+                            </button>
+                        </div>
+
+                    </div>
+                    <div class="trip-card">
+
+                        <img src="/images/Cairo to Aswan.png" class="trip-image">
+
+                        <div class="trip-content">
+
+                            <span class="badge-trip">Beach</span>
+
+                            <h3>Cairo → Hurghada</h3>
+
+                            <div class="trip-info">
+                                <span><i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i>
+                                    09:00 AM</span>
+                                <span>→</span>
+                                <span><i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i>
+                                    02:00 PM</span>
+                                <span>
+                                    5h</span>
+                            </div>
+
+                            <div class="rating">
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <strong>4.9</strong>
+                                <span>(32 reviews)</span>
+                            </div>
+
+                            <div class="tags">
+                                <span>Premium Express</span>
+                                <span>24 seats left</span>
+                            </div>
+
+                            <div class="features">
+                                <span><i class="fa-solid fa-wifi" style="color: rgb(0, 0, 0);"></i>
+                                    WiFi</span>
+                                <span><i class="fa-regular fa-snowflake" style="color: rgb(0, 0, 0);"></i>
+                                    AC</span>
+                                <span><i class="fa-solid fa-bolt" style="color: rgb(0, 0, 0);"></i>
+
+                                    USB Charging</span>
+                            </div>
+
+                        </div>
+
+                        <div class="trip-price">
+
+                            <small>From</small>
+
+                            <h2 class="trip-amount">$35</h2>
+
+                            <small>per seat</small>
+
+                            <button class="details-btn">
+                                View Details
+                            </button>
+
+                            <button class="book-btn-t" onclick="window.location.href='Trip-Details.html'">
+                                Book Now →
+                            </button>
+                        </div>
+
+                    </div>
+                    <div class="trip-card">
+
+                        <img src="/images/Cairo to Hurghada.png" class="trip-image">
+
+                        <div class="trip-content">
+
+                            <span class="badge-trip">Beach</span>
+
+                            <h3>Cairo → Hurghada</h3>
+
+                            <div class="trip-info">
+                                <i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i>
+                                09:00 AM → <i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i>
+                                02:00 PM
+                                5h
+                            </div>
+
+                            <div class="rating">
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <strong>4.9</strong>
+                                <span>(32 reviews)</span>
+                            </div>
+
+                            <div class="tags">
+                                <span>Premium Express</span>
+                                <span>24 seats left</span>
+                            </div>
+
+                            <div class="features">
+                                <span><i class="fa-solid fa-wifi" style="color: rgb(0, 0, 0);"></i>
+                                    WiFi</span>
+                                <span><i class="fa-regular fa-snowflake" style="color: rgb(0, 0, 0);"></i>
+                                    AC</span>
+                                <span><i class="fa-solid fa-bolt" style="color: rgb(0, 0, 0);"></i>
+
+                                    USB Charging</span>
+                            </div>
+
+                        </div>
+
+                        <div class="trip-price">
+
+                            <small>From</small>
+
+                            <h2 class="trip-amount">$35</h2>
+
+                            <small>per seat</small>
+
+                            <button class="details-btn">
+                                View Details
+                            </button>
+
+                            <button class="book-btn-t" onclick="window.location.href='Trip-Details.html'">
+                                Book Now →
+                            </button>
+
+                        </div>
+
+                    </div>
+                    <div class="trip-card">
+                        <img src="/images/Giza & Cairo.png" class="trip-image">
+
+                        <div class="trip-content">
+                            <span class="badge-trip">Beach</span>
+
+                            <h3>Cairo → Hurghada</h3>
+
+                            <div class="trip-info">
+                                <i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i>
+                                09:00 AM → <i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i>
+                                02:00 PM 5h
+                            </div>
+
+                            <div class="rating">
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <strong>4.9</strong>
+                                <span>(32 reviews)</span>
+                            </div>
+
+                            <div class="tags">
+                                <span>Premium Express</span>
+                                <span>24 seats left</span>
+                            </div>
+
+                            <div class="features">
+                                <span><i class="fa-solid fa-wifi" style="color: rgb(0, 0, 0);"></i>
+                                    WiFi</span>
+                                <span><i class="fa-regular fa-snowflake" style="color: rgb(0, 0, 0);"></i>
+                                    AC</span>
+                                <span><i class="fa-solid fa-bolt" style="color: rgb(0, 0, 0);"></i>
+
+                                    USB Charging</span>
+                            </div>
+                        </div>
+
+                        <div class="trip-price">
+                            <small>From</small>
+                            <h2 class="trip-amount">$35</h2>
+                            <small>per seat</small>
+
+                            <button class="details-btn">
+                                View Details
+                            </button>
+
+                            <button class="book-btn-t" onclick="window.location.href='Trip-Details.html'">
+                                Book Now →
+                            </button>
+
+                        </div>
+                    </div>
+                    <div class="trip-card">
+                        <img src="/images/Cairo to Luxor.png" class="trip-image">
+
+                        <div class="trip-content">
+
+                            <span class="badge-trip">Beach</span>
+
+                            <h3>Cairo → Hurghada</h3>
+
+                            <div class="trip-info">
+                                <i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i>
+                                09:00 AM → <i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i>
+                                02:00 PM 5h
+                            </div>
+
+                            <div class="rating">
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <strong>4.9</strong>
+                                <span>(32 reviews)</span>
+                            </div>
+
+                            <div class="tags">
+                                <span>Premium Express</span>
+                                <span>24 seats left</span>
+                            </div>
+
+                            <div class="features">
+                                <span><i class="fa-solid fa-wifi" style="color: rgb(0, 0, 0);"></i>
+                                    WiFi</span>
+                                <span><i class="fa-regular fa-snowflake" style="color: rgb(0, 0, 0);"></i>
+                                    AC</span>
+                                <span><i class="fa-solid fa-bolt" style="color: rgb(0, 0, 0);"></i>
+
+                                    USB Charging</span>
+                            </div>
+
+                        </div>
+
+                        <div class="trip-price">
+
+                            <small>From</small>
+                            <h2 class="trip-amount">$35</h2>
+                            <small>per seat</small>
+
+                            <button class="details-btn">
+                                View Details
+                            </button>
+
+                            <button class="book-btn-t" onclick="window.location.href='Trip-Details.html'">
+                                Book Now →
+                            </button>
+
+                        </div>
+                    </div>
+                    <div class="trip-card">
+                        <img src="/images/Cairo to Siwa.png" class="trip-image">
+
+                        <div class="trip-content">
+
+                            <span class="badge-trip">Beach</span>
+
+                            <h3>Cairo → Hurghada</h3>
+
+                            <div class="trip-info">
+                                <i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i>
+                                09:00 AM → <i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i>
+                                02:00 PM 5h
+                            </div>
+
+                            <div class="rating">
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <strong>4.9</strong>
+                                <span>(32 reviews)</span>
+                            </div>
+
+                            <div class="tags">
+                                <span>Premium Express</span>
+                                <span>24 seats left</span>
+                            </div>
+
+                            <div class="features">
+                                <span><i class="fa-solid fa-wifi" style="color: rgb(0, 0, 0);"></i>
+                                    WiFi</span>
+                                <span><i class="fa-regular fa-snowflake" style="color: rgb(0, 0, 0);"></i>
+                                    AC</span>
+                                <span><i class="fa-solid fa-bolt" style="color: rgb(0, 0, 0);"></i>
+
+                                    USB Charging</span>
+                            </div>
+
+                        </div>
+
+                        <div class="trip-price">
+
+                            <small>From</small>
+
+                            <h2 class="trip-amount">$35</h2>
+
+                            <small>per seat</small>
+
+                            <button class="details-btn">
+                                View Details
+                            </button>
+
+                            <button class="book-btn-t" onclick="window.location.href='Trip-Details.html'">
+                                Book Now →
+                            </button>
+
+                        </div>
+                    </div>
+                    <div class="trip-card">
+                        <img src="/images/Egypt pyramids.png" class="trip-image">
+
+                        <div class="trip-content">
+
+                            <span class="badge-trip">Beach</span>
+
+                            <h3>Cairo → Hurghada</h3>
+
+                            <div class="trip-info">
+                                <i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i>
+                                09:00 AM → <i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i>
+                                02:00 PM 5h
+                            </div>
+
+                            <div class="rating">
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <i class="fa-solid fa-star" style="color: rgb(226, 219, 15);"></i>
+                                <strong>4.9</strong>
+                                <span>(32 reviews)</span>
+                            </div>
+
+                            <div class="tags">
+                                <span>Premium Express</span>
+                                <span>24 seats left</span>
+                            </div>
+
+                            <div class="features">
+                                <span><i class="fa-solid fa-wifi" style="color: rgb(0, 0, 0);"></i>
+                                    WiFi</span>
+                                <span><i class="fa-regular fa-snowflake" style="color: rgb(0, 0, 0);"></i>
+                                    AC</span>
+                                <span><i class="fa-solid fa-bolt" style="color: rgb(0, 0, 0);"></i>
+
+                                    USB Charging</span>
+                            </div>
+
+                        </div>
+
+                        <div class="trip-price">
+
+                            <small>From</small>
+
+                            <h2 class="trip-amount">$35</h2>
+
+                            <small>per seat</small>
+
+                            <button class="details-btn">
+                                View Details
+                            </button>
+
+                            <button class="book-btn-t" onclick="window.location.href='Trip-Details.html'">
+                                Book Now →
+                            </button>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <footer class="footer-section">
+        <div class="container">
+
+            <div class="footer-content">
+
+
+                <div class="footer-col footer-about">
+
+                    <div class="footer-logo">
+                        <img src="images/logo.png" alt="">
+                    </div>
+
+                    <p>
+                        Egypt's premier travel platform,
+                        connecting you to the most beautiful
+                        destinations across the land of the
+                        pharaohs.
+                    </p>
+
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+
+                </div>
+
+                <div class="footer-col">
+
+                    <h4>Quick Links</h4>
+
+                    <ul>
+                        <li><a href="/index.html">Home</a></li>
+                        <li><a href="/trip.html">All Trips</a></li>
+                        <li><a href="/My-Bookings.html">My Bookings</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="footer-col">
+
+                    <h4>Top Destinations</h4>
+
+                    <ul>
+                        <li><a href="#">Luxor</a></li>
+                        <li><a href="#">Aswan</a></li>
+                        <li><a href="#">Hurghada</a></li>
+                        <li><a href="#">Siwa Oasis</a></li>
+                        <li><a href="#">Alexandria</a></li>
+                        <li><a href="#">Sharm El-Sheikh</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="footer-col">
+
+                    <h4>Contact Us</h4>
+
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            16 Tahrir Square, Cairo, Egypt
+                        </li>
+
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            tito12345678tarek@gmail.com
+                        </li>
+
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            +20 101 115 9710
+                        </li>
+                    </ul>
+
+                    <h5 class="subscribe-title">
+                        Subscribe for travel deals
+                    </h5>
+
+                    <div class="subscribe-box">
+                        <input type="email" placeholder="Your email">
+                        <button>Join</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>© 2026 EgyTrips. All rights reserved.</p>
+
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+
+            </div>
+
+        </div>
+    </footer>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+
+
+</body>
+
+</html>
